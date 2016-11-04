@@ -6,7 +6,7 @@
 1. Firstly, download all the files!
 2. Get rid of the gitattributes, gitignore and readme files, they're annoying clutter. Remember to keep the License file!
 3. Run the command:
-    ./blogsetup
+   `./blogsetup`
 4. An installation program will begin running
 5. Firstly it will ask for your web server name, this is simply the domain of your webserver ("google.com")
 6. Now it will ask for your Current Working Directory, relative to /var/www, or wherever your domain directs to, so if your blog is going to be housed at "example.com/blog", then you would type "/blog". Simple enough!
@@ -15,7 +15,7 @@
 9. Now the setup program will work its magic and make sure all of your files are in proper working order
 10. There's now one last thing you need to do. Open up the "bg-admin.php" file, and scroll down to the very bottom.
 11. Replace these lines:
-    $username = "DemoUser";
-    $password = password_hash("Password", PASSWORD_DEFAULT);
+    `$username = "DemoUser";
+    $password = password_hash("Password", PASSWORD_DEFAULT);`
 Where "DemoUser" becomes your desired username, and "Password" your desired password
 12. And that's it! You're ready to start blogging!

@@ -1,4 +1,4 @@
-# A smol guide on installing the software on your very own server
+# A guide on installing the software on your own server
 ## Step by step instructions below \/ \/
 
 ### So far only UNIX-style OSs are supported, if you're on Windows, support should be coming soon

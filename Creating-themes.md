@@ -1,3 +1,9 @@
+## Standard Abbreviations
+4 abbreviations can be used in every file to represent things that will change from installation to installation
+- `##wsn##` Represents the web server name (e.g. github.com)
+- `##cwd##` Represents the path of the BlogR installation (e.g. /demos/blogr)
+- `##bgn##` Represents the blog name
+- `##bgt##` Represents the blog title
 
 ## Structure
 A BlogR theme consists of a zipped directory containing 5 files, these are: 

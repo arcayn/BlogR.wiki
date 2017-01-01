@@ -9,7 +9,7 @@ In all theme files it is important to use absolute links rather than relative li
 ## Standard Abbreviations
 4 abbreviations can be used in every file to represent things that will change from installation to installation
 - `##wsn##` Represents the web server name (e.g. github.com)
-- `##cwd##` Represents the path of the BlogR installation (e.g. /demos/blogr)
+- `##cwd##` Represents the path of the BlogR installation root folder (e.g. /demos/blogr)
 - `##bgn##` Represents the blog name
 - `##bgt##` Represents the blog title
 

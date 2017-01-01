@@ -44,3 +44,7 @@ This is the file which defines the HTML for a post. The post data (ID, Title, Co
 
 ### rsspage.blg
 This is a `.xsl` file which will be attatched to the `rss.xml` page. The standard abbreviations apply.
+
+## General Tips
+- We advise to look through the two included themes to get a better understanding of how the themes work before you create your own
+- As the Software changes, so will the constituents of a theme, so Watch this repo and stay updated on how you need to keep your theme updated!

@@ -1,3 +1,6 @@
+# PLEASE READ THIS ENTIRE GUIDE BEFORE CONTINUING
+There are hundreds of reasons why you would want to create your own theme for BlogR, and we've attempted to make it as easy as possible. All that's required is knowledge of HTML and this guide!
+
 ## File format
 Every essential file within a BlogR theme is HTML markup, with the exception of `rsspage.blg`. These can include JavaScript/CSS and anything else you would expect from an HTML file. `rsspage.blg` is an `XSL` file. Read about XSL [here](https://www.w3.org/Style/XSL/WhatIsXSL.html)
 ### A word about links
@@ -58,6 +61,9 @@ This is the file which defines the HTML for a post. The post data (ID, Title, Co
 
 ### rsspage.blg
 This is a `.xsl` file which will be attatched to the `rss.xml` page. The standard abbreviations apply.
+
+## Distribution
+Once the files are made, all that remains is for you to place the directory into a zipped folder and distribute it to your clients however you wish. Theme installation is a one-click process through the admin panel.
 
 ## General Tips
 - We advise to look through the two included themes to get a better understanding of how the themes work before you create your own

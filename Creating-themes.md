@@ -1,5 +1,5 @@
 ## File format
-Every file within a BlogR theme is HTML markup. These can include JavaScript/CSS and anything else you would expect from an HTML file
+Every essential file within a BlogR theme is HTML markup, with the exception of `rsspage.blg`. These can include JavaScript/CSS and anything else you would expect from an HTML file. `rsspage.blg` is an `XSL` file. Read about XSL [here](https://www.w3.org/Style/XSL/WhatIsXSL.html)
 ### A word about links
 In all theme files it is important to use absolute links rather than relative links, as the theme contents will be placed in various different places around the installation, however if relative links are ESSENTIAL, then these locations are safe to use them (please note this is subject to change):
 - `header.txt`, `newposthtml.txt` and `footer.txt` are used all around the server. **RELATIVE LINKS CANNOT BE USED**

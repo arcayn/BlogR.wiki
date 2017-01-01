@@ -3,6 +3,6 @@
 1. Type these two commands:
    ```sh
    g++ blogsetup.cpp
-   ./a.out```
+   ./a.out
 
 This will recompile the source and run the setup program as usual
